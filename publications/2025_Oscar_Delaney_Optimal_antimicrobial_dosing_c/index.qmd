@@ -12,5 +12,5 @@ issue: 9
 page: 1900--1910
 year: 2025
 image: featured.png
-pub_number: 76
+pub_number: 75
 ---

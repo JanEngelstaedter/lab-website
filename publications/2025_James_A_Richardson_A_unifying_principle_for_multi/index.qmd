@@ -12,5 +12,5 @@ issue: 24
 page: e2424996122
 year: 2025
 image: featured.png
-pub_number: 77
+pub_number: 76
 ---

@@ -12,5 +12,5 @@ issue: 31
 page: e2424307122
 year: 2025
 image: featured.png
-pub_number: 75
+pub_number: 74
 ---

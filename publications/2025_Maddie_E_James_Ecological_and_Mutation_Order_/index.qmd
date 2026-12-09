@@ -12,5 +12,5 @@ issue:
 page: e70090
 year: 2025
 #image: featured.gif
-pub_number: 74
+pub_number: 73
 ---
